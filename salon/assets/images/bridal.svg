@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title">
+  <title id="title">Elegant bridal updo sample image with pearls and soft flowers</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#f4eadc"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4b3a2d"/>
+      <stop offset="1" stop-color="#171717"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d8d0c5"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="600" cy="420" r="340" fill="#fff" opacity=".65"/>
+  <path d="M260 650c20-260 110-430 340-430s320 170 340 430c-110 95-560 95-680 0Z" fill="url(#hair)"/>
+  <path d="M380 420c90-150 300-170 440-35 45 45 45 110 0 160-100 105-350 100-440-5-30-35-30-75 0-120Z" fill="#171717" opacity=".35"/>
+  <path d="M600 185c80 80 80 180 0 260-80-80-80-180 0-260Z" fill="#fffdf8"/>
+  <g fill="url(#pearl)">
+    <circle cx="475" cy="300" r="14"/>
+    <circle cx="515" cy="275" r="16"/>
+    <circle cx="560" cy="260" r="15"/>
+    <circle cx="605" cy="255" r="15"/>
+    <circle cx="650" cy="260" r="15"/>
+    <circle cx="695" cy="275" r="16"/>
+    <circle cx="735" cy="300" r="14"/>
+    <circle cx="455" cy="450" r="18"/>
+    <circle cx="500" cy="480" r="18"/>
+    <circle cx="745" cy="450" r="18"/>
+    <circle cx="700" cy="480" r="18"/>
+  </g>
+  <g transform="translate(525 175)">
+    <circle cx="75" cy="75" r="42" fill="#c78b86"/>
+    <circle cx="35" cy="95" r="32" fill="#f4eadc"/>
+    <circle cx="115" cy="95" r="32" fill="#f4eadc"/>
+    <circle cx="75" cy="55" r="28" fill="#fff"/>
+    <path d="M75 115v80" stroke="#b58a3a" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <path d="M385 600c90 50 330 50 430 0" fill="none" stroke="#c78b86" stroke-width="12" opacity=".55"/>
+</svg>

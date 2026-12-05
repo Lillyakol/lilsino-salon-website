@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title">
+  <title id="title">Close-up sample image of styled hair being trimmed with scissors</title>
+  <defs>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4b3a2d"/>
+      <stop offset="0.55" stop-color="#6e5137"/>
+      <stop offset="1" stop-color="#2b221c"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf7f0"/>
+      <stop offset="1" stop-color="#e4d9c9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="600" cy="450" r="360" fill="#f4eadc"/>
+  <path d="M160 180c210 120 330 310 350 560-170 70-340 30-450-120V180Z" fill="url(#hair)" opacity=".95"/>
+  <path d="M600 120c190 150 320 330 300 600H570c60-190 30-390-70-600Z" fill="url(#hair)" opacity=".88"/>
+  <path d="M260 310c120 90 210 230 240 410" fill="none" stroke="#8a6a4a" stroke-width="12" opacity=".45" stroke-linecap="round"/>
+  <path d="M650 260c140 150 200 300 190 480" fill="none" stroke="#8a6a4a" stroke-width="12" opacity=".4" stroke-linecap="round"/>
+  <g transform="translate(710 300) rotate(-28)" stroke="#171717" stroke-width="18" fill="none" stroke-linecap="round">
+    <path d="M0 190L170 20"/>
+    <path d="M70 190L230 35"/>
+    <path d="M0 190c60 42 125 42 185 0"/>
+    <circle cx="0" cy="190" r="18" fill="#171717"/>
+    <circle cx="70" cy="190" r="18" fill="#171717"/>
+  </g>
+  <path d="M500 430c80 45 150 110 190 200" fill="none" stroke="#c78b86" stroke-width="16" stroke-linecap="round" opacity=".75"/>
+</svg>

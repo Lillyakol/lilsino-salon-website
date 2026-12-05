@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title">
+  <title id="title">Sample image of shiny healthy hair with a nourishing serum bottle</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#e8dcc9"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b221c"/>
+      <stop offset="0.55" stop-color="#6e5137"/>
+      <stop offset="1" stop-color="#a8792d"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#f4eadc" stop-opacity=".9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="440" cy="450" r="310" fill="#f4eadc"/>
+  <path d="M150 170c210 95 270 300 180 590-120 80-300 45-390-90V170Z" fill="url(#hair)"/>
+  <path d="M480 120c230 120 320 330 250 620H430c100-230 85-450-50-620Z" fill="url(#hair)" opacity=".88"/>
+  <path d="M235 300c90 110 115 260 75 430" fill="none" stroke="#e6bd83" stroke-width="16" opacity=".55" stroke-linecap="round"/>
+  <path d="M555 250c105 160 125 330 70 500" fill="none" stroke="#e6bd83" stroke-width="16" opacity=".45" stroke-linecap="round"/>
+  <g transform="translate(830 255)">
+    <rect x="65" y="45" width="110" height="60" rx="16" fill="#b58a3a"/>
+    <rect x="45" y="105" width="150" height="430" rx="42" fill="url(#glass)" stroke="#e4d9c9" stroke-width="10"/>
+    <rect x="80" y="180" width="80" height="235" rx="22" fill="#c78b86" opacity=".82"/>
+    <rect x="55" y="450" width="130" height="55" rx="18" fill="#ffffff"/>
+    <path d="M95 255c25 45 55 45 80 0" fill="none" stroke="#fff" stroke-width="10" opacity=".8"/>
+  </g>
+  <path d="M820 690c100 45 190 45 260 0" fill="none" stroke="#78906f" stroke-width="16" stroke-linecap="round" opacity=".7"/>
+</svg>
