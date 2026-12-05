@@ -3,192 +3,456 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>lilsino's salon — Hair, color, care</title>
-  <meta name="description" content="lilsino's salon: a clean, responsive static website for hair cuts, color, treatments, and styling.">
+  <title>Lilsino Beauty Salon — Beauty • Confidence • Elegance | Kigali</title>
+  <meta name="description" content="Lilsino Beauty Salon in Kicukiro, Kigali — bridal & natural glam makeup, acrylic nails, pedicure, wig installation & customization, hair styling and braiding. Beauty • Confidence • Elegance.">
+  <meta name="theme-color" content="#b76e79">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23b76e79'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Georgia,serif'%3EL%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <a class="brand" href="#main" aria-label="lilsino's salon home">
-      <span class="brand-mark" aria-hidden="true">L</span>
-      <span class="brand-name">lilsino's salon</span>
-    </a>
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="topbar">
+      <p class="topbar-item">📍 Kicukiro, Kigali, Rwanda</p>
+      <p class="topbar-item topbar-hours"><span class="open-dot" id="openDot" aria-hidden="true"></span><span id="openStatus">Open today</span></p>
+      <a class="topbar-item topbar-link" href="tel:+250788123456">📞 +250 788 123 456</a>
+    </div>
 
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-    </button>
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Lilsino Beauty Salon — home">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-text">
+          <span class="brand-name">Lilsino</span>
+          <span class="brand-sub">Beauty Salon</span>
+        </span>
+      </a>
 
-    <nav class="site-nav" id="site-nav" aria-label="Primary">
-      <a href="#services">Services</a>
-      <a href="#team">Team</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#contact">Contact</a>
-    </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-rose nav-book" href="#booking">Book Now</a>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Hair · Color · Care</p>
-        <h1 id="hero-title">Look like yourself, only better.</h1>
-        <p class="hero-lede">A calm, modern salon for cuts, color, treatments, and styles made around your hair, not a trend.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#contact">Book an appointment</a>
-          <a class="button button-secondary" href="#services">See services</a>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=2000&auto=format&fit=crop"
+           alt="Luxurious salon interior with elegant hair washing stations" fetchpriority="high"
+           onerror="this.onerror=null;this.src='assets/images/real/hero-salon.jpg'">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-script reveal">Welcome to</p>
+        <p class="eyebrow eyebrow-light reveal">Beauty • Confidence • Elegance</p>
+        <h1 id="hero-title" class="reveal">Welcome to <span class="gold-text">Lilsino Beauty Salon</span>, where beauty meets elegance.</h1>
+        <p class="hero-lede reveal">Makeup artistry, flawless nails, wig perfection and hair styling — crafted with love in Kicukiro, Kigali, so you leave feeling beautiful, confident and empowered.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-rose btn-lg" href="#booking">✨ Book Appointment</a>
+          <a class="btn btn-glass btn-lg" href="#contact">Contact Us</a>
         </div>
+        <ul class="hero-stats reveal" aria-label="Salon highlights">
+          <li><strong>★★★★★</strong><span>5-Star Loved</span></li>
+          <li><strong>10+</strong><span>Signature Services</span></li>
+          <li><strong>Kigali</strong><span>Kicukiro, Rwanda</span></li>
+        </ul>
       </div>
-
-      <figure class="hero-art">
-        <img src="assets/images/real/hero-salon.jpg" alt="Stylish salon interior with warm lighting, mirrors, a salon chair, and a basin." width="1600" height="1000" decoding="async">
-      </figure>
+      <a class="scroll-cue" href="#about" aria-label="Scroll down to About section"><span aria-hidden="true"></span></a>
     </section>
 
-    <section class="section" id="services" aria-labelledby="services-title">
-      <div class="section-heading">
-        <p class="eyebrow">Services</p>
-        <h2 id="services-title">What we do</h2>
-        <p>Replace these sample services with your salon’s real menu. Keep descriptions short and honest.</p>
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>💄 Bridal Makeup ✦ ✨ Natural Glam ✦ 💅 Acrylic Nails ✦ 👑 Wig Installation ✦ 💇 Hair Styling ✦ 🦶 Pedicure ✦ 🎓 Graduation Makeup ✦ 💅 Gel Polish ✦ 👑 Wig Customization ✦ 💇 Braiding ✦&nbsp;</span>
+        <span>💄 Bridal Makeup ✦ ✨ Natural Glam ✦ 💅 Acrylic Nails ✦ 👑 Wig Installation ✦ 💇 Hair Styling ✦ 🦶 Pedicure ✦ 🎓 Graduation Makeup ✦ 💅 Gel Polish ✦ 👑 Wig Customization ✦ 💇 Braiding ✦&nbsp;</span>
       </div>
+    </div>
 
-      <div class="card-grid">
-        <article class="card">
-          <h3>Cut &amp; Style</h3>
-          <p>Shape, trim, blow-dry, and finish for everyday hair, events, and occasions.</p>
-          <p class="card-meta">Consultation first · No pressure</p>
-        </article>
-        <article class="card">
-          <h3>Color</h3>
-          <p>Gloss, balayage, full color, toning, and gentle care for color-treated hair.</p>
-          <p class="card-meta">Patch test available · Ingredients reviewed</p>
-        </article>
-        <article class="card">
-          <h3>Treatments</h3>
-          <p>Repair, shine, scalp care, and recovery options for dry, damaged, or over-processed hair.</p>
-          <p class="card-meta">Recommended after a hair check</p>
-        </article>
-        <article class="card">
-          <h3>Bridal &amp; Events</h3>
-          <p>Trials, updos, makeup-ready styling, and touch-up guidance for weddings and events.</p>
-          <p class="card-meta">Book early · Calm appointment</p>
-        </article>
-      </div>
-    </section>
+    <!-- ===== About ===== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <img class="about-img-main" src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?q=80&w=1200&auto=format&fit=crop"
+               alt="Elegant beauty salon interior in blush and rose-gold tones" loading="lazy" decoding="async"
+               onerror="this.onerror=null;this.src='assets/images/real/salon-space.jpg'">
+          <img class="about-img-small" src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=800&auto=format&fit=crop"
+               alt="Luxury makeup brushes and cosmetics" loading="lazy" decoding="async"
+               onerror="this.onerror=null;this.src='assets/images/real/treatment.jpg'">
+          <div class="about-badge" aria-hidden="true">
+            <strong>5.0 ★</strong><span>Client<br>Rating</span>
+          </div>
+        </div>
 
-    <section class="section section-alt" id="team" aria-labelledby="team-title">
-      <div class="section-heading">
-        <p class="eyebrow">Team</p>
-        <h2 id="team-title">Care with personality</h2>
-        <p>Replace placeholder roles with real names, specialties, and short bios. Do not invent credentials.</p>
-      </div>
-
-      <div class="card-grid team-grid">
-        <article class="card person">
-          <div class="portrait" aria-hidden="true"><span>01</span></div>
-          <h3>Lead Stylist</h3>
-          <p>Cut, color, and consultation. Sample bio — replace with a real introduction.</p>
-        </article>
-        <article class="card person">
-          <div class="portrait" aria-hidden="true"><span>02</span></div>
-          <h3>Color Specialist</h3>
-          <p>Color correction, balayage, and gloss. Sample bio — replace with a real introduction.</p>
-        </article>
-        <article class="card person">
-          <div class="portrait" aria-hidden="true"><span>03</span></div>
-          <h3>Stylist</h3>
-          <p>Everyday cuts, updos, and event styling. Sample bio — replace with a real introduction.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="gallery" aria-labelledby="gallery-title">
-      <div class="section-heading">
-        <p class="eyebrow">Gallery</p>
-        <h2 id="gallery-title">Work and atmosphere</h2>
-        <p>These are real CC0 stock photos, not photos of lilsino's salon. Replace them with your own salon photos when you have permission to use them.</p>
-      </div>
-
-      <div class="gallery" aria-label="Salon images">
-        <figure class="gallery-item">
-          <img src="assets/images/real/cut-style.jpg" alt="CC0 haircut photo." loading="lazy" width="1200" height="900" decoding="async">
-          <figcaption>Cut &amp; style</figcaption>
-        </figure>
-        <figure class="gallery-item">
-          <img src="assets/images/real/hair-color.jpg" alt="CC0 photo from a barbershop titled Hair coloring." loading="lazy" width="1200" height="900" decoding="async">
-          <figcaption>Color</figcaption>
-        </figure>
-        <figure class="gallery-item">
-          <img src="assets/images/real/treatment.jpg" alt="Woman using a hair straightener." loading="lazy" width="1200" height="900" decoding="async">
-          <figcaption>Treatment</figcaption>
-        </figure>
-        <figure class="gallery-item">
-          <img src="assets/images/real/salon-space.jpg" alt="Beauty salon interior with warm lighting, mirrors, seats, and a basin." loading="lazy" width="1200" height="900" decoding="async">
-          <figcaption>Salon space</figcaption>
-        </figure>
-        <figure class="gallery-item">
-          <img src="assets/images/real/hero-salon.jpg" alt="Stylish salon interior with warm lighting, mirrors, a salon chair, and a basin." loading="lazy" width="1600" height="1000" decoding="async">
-          <figcaption>Salon space</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
-      <div class="section-heading">
-        <p class="eyebrow">Contact</p>
-        <h2 id="contact-title">Book or ask a question</h2>
-        <p>Replace placeholder contact details before publishing. This is a static template; no form data is stored.</p>
-      </div>
-
-      <div class="contact-grid">
-        <div class="contact-card">
-          <h3>Visit</h3>
-          <p>123 Main Street<br>Your City</p>
-          <h3>Hours</h3>
-          <ul>
-            <li>Tuesday–Saturday: 9:00–18:00</li>
-            <li>Sunday–Monday: Closed</li>
+        <div class="about-copy reveal">
+          <p class="eyebrow">✦ About Us</p>
+          <h2 id="about-title">Where <span class="gold-text">beauty</span> meets <em>elegance</em></h2>
+          <p class="lead">At Lilsino Beauty Salon, we specialize in makeup artistry, nail care, wig installation, hair styling, and beauty treatments. Our mission is to help every client feel beautiful, confident, and empowered.</p>
+          <ul class="about-list">
+            <li>💄 Professional makeup for brides, graduates &amp; every occasion</li>
+            <li>💅 Precision nail care, acrylics &amp; custom nail art</li>
+            <li>👑 Natural-looking wig installation &amp; customization</li>
+            <li>💇 Hair styling &amp; braiding tailored to you</li>
           </ul>
-          <p class="form-note">Sample hours — confirm your real schedule.</p>
+          <p class="script-sign">Beauty • Confidence • Elegance</p>
+          <a class="btn btn-dark" href="#services">Explore Our Services →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services / Pricing ===== -->
+    <section class="section section-blush" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Our Services &amp; Pricing</p>
+          <h2 id="services-title">Signature <span class="gold-text">Services</span></h2>
+          <p class="section-sub">Luxury treatments, transparent prices. Tap “Book” on any service and we’ll prepare your appointment.</p>
         </div>
 
-        <form class="contact-form" action="mailto:contact@example.com" method="post" enctype="text/plain">
-          <label>
-            Name
-            <input type="text" name="name" autocomplete="name" required>
-          </label>
-          <label>
-            Email
-            <input type="email" name="email" autocomplete="email" required>
-          </label>
-          <label>
-            Service
-            <select name="service">
-              <option>Cut &amp; style</option>
-              <option>Color</option>
-              <option>Treatment</option>
-              <option>Bridal &amp; event</option>
-              <option>Other</option>
+        <div id="pricing" class="filter-bar reveal" role="group" aria-label="Filter services by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Services</button>
+          <button type="button" class="filter-btn" data-filter="makeup">💄 Makeup</button>
+          <button type="button" class="filter-btn" data-filter="nails">💅 Nails &amp; Care</button>
+          <button type="button" class="filter-btn" data-filter="hair">👑 Hair &amp; Wigs</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card reveal" data-category="makeup">
+            <div class="service-icon" aria-hidden="true">💄</div>
+            <h3>Bridal Makeup</h3>
+            <p>A complete luxury bridal look for your big day — flawless base, expert eye artistry and a long-lasting finish that photographs beautifully.</p>
+            <div class="service-foot"><span class="price">30,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Bridal Makeup">Book</button></div>
+          </article>
+
+          <article class="service-card reveal" data-category="makeup">
+            <div class="service-icon" aria-hidden="true">✨</div>
+            <h3>Natural Glam Makeup</h3>
+            <p>Soft, radiant glam that enhances your natural beauty — perfect for photoshoots, dates and special occasions.</p>
+            <div class="service-foot"><span class="price">20,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Natural Glam Makeup">Book</button></div>
+          </article>
+
+          <article class="service-card reveal" data-category="makeup">
+            <div class="service-icon" aria-hidden="true">🎓</div>
+            <h3>Graduation Makeup</h3>
+            <p>Celebrate in style with polished, camera-ready makeup tailored to your graduation outfit and photos.</p>
+            <div class="service-foot"><span class="price">25,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Graduation Makeup">Book</button></div>
+          </article>
+
+          <article class="service-card reveal" data-category="nails">
+            <div class="service-icon" aria-hidden="true">💅</div>
+            <h3>Gel Polish</h3>
+            <p>High-shine gel polish in your favourite shades, applied precisely for a neat, long-lasting finish.</p>
+            <div class="service-foot"><span class="price">10,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Gel Polish">Book</button></div>
+          </article>
+
+          <article class="service-card reveal" data-category="nails">
+            <div class="service-icon" aria-hidden="true">💅</div>
+            <h3>Acrylic Nails &amp; Nail Art</h3>
+            <p>Sculpted acrylic nails with custom nail art — from elegant French tips to bold, creative designs.</p>
+            <div class="service-foot"><span class="price">15,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Acrylic Nails & Nail Art">Book</button></div>
+          </article>
+
+          <article class="service-card reveal" data-category="nails">
+            <div class="service-icon" aria-hidden="true">🦶</div>
+            <h3>Pedicure</h3>
+            <p>A relaxing foot soak, gentle exfoliation, nail care and massage for soft, refreshed feet.</p>
+            <div class="service-foot"><span class="price">10,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Pedicure">Book</button></div>
+          </article>
+
+          <article class="service-card reveal" data-category="hair">
+            <div class="service-icon" aria-hidden="true">👑</div>
+            <h3>Wig Installation</h3>
+            <p>Seamless, secure wig installation with a natural finish that looks and feels like your own hair.</p>
+            <div class="service-foot"><span class="price">25,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Wig Installation">Book</button></div>
+          </article>
+
+          <article class="service-card reveal" data-category="hair">
+            <div class="service-icon" aria-hidden="true">👑</div>
+            <h3>Wig Customization</h3>
+            <p>Hairline plucking, tinting, styling and cuts tailored to give your wig a perfectly natural look.</p>
+            <div class="service-foot"><span class="price">35,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Wig Customization">Book</button></div>
+          </article>
+
+          <article class="service-card reveal" data-category="hair">
+            <div class="service-icon" aria-hidden="true">💇</div>
+            <h3>Hair Styling</h3>
+            <p>Silk press, curls, updos and everyday styling to suit your hair texture, outfit and occasion.</p>
+            <div class="service-foot"><span class="price">20,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Hair Styling">Book</button></div>
+          </article>
+
+          <article class="service-card reveal" data-category="hair">
+            <div class="service-icon" aria-hidden="true">💇</div>
+            <h3>Braiding</h3>
+            <p>Neat, protective braided styles — cornrows, box braids and more — done with care for your hair and scalp.</p>
+            <div class="service-foot"><span class="price">15,000 <small>RWF</small></span><button type="button" class="btn btn-rose btn-sm book-service" data-service="Braiding">Book</button></div>
+          </article>
+        </div>
+        <p class="pricing-note reveal">All prices in RWF. Bridal &amp; graduation bookings — we recommend reserving early. <a href="#booking">Book your appointment →</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Gallery</p>
+          <h2 id="gallery-title">Our Work, <span class="gold-text">Our Pride</span></h2>
+          <p class="section-sub">Tap any photo to view it up close. Prices shown are for the featured service.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-caption="Bridal Makeup" data-price="30,000 RWF" aria-label="View larger photo: Bridal Makeup, 30,000 RWF">
+              <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=1000&auto=format&fit=crop" alt="Bridal makeup being applied" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/real/cut-style.jpg'">
+              <figcaption><span>Bridal Makeup</span><strong>30,000 RWF</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-caption="Acrylic Nails & Nail Art" data-price="15,000 RWF" aria-label="View larger photo: Acrylic Nails and Nail Art, 15,000 RWF">
+              <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=1000&auto=format&fit=crop" alt="Acrylic nails and nail art manicure" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/real/treatment.jpg'">
+              <figcaption><span>Acrylic Nails &amp; Nail Art</span><strong>15,000 RWF</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-caption="Hair Styling" data-price="20,000 RWF" aria-label="View larger photo: Hair Styling, 20,000 RWF">
+              <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1000&auto=format&fit=crop" alt="Professional hair styling in the salon" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/real/hair-color.jpg'">
+              <figcaption><span>Hair Styling</span><strong>20,000 RWF</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-caption="Wig Installation" data-price="25,000 RWF" aria-label="View larger photo: Wig Installation, 25,000 RWF">
+              <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=1000&auto=format&fit=crop" alt="Wig installation and detailed hair work" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/real/cut-style.jpg'">
+              <figcaption><span>Wig Installation</span><strong>25,000 RWF</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-caption="Pedicure" data-price="10,000 RWF" aria-label="View larger photo: Pedicure, 10,000 RWF">
+              <img src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4?q=80&w=1000&auto=format&fit=crop" alt="Relaxing pedicure and spa care" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/real/salon-space.jpg'">
+              <figcaption><span>Pedicure</span><strong>10,000 RWF</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-caption="Natural Glam Makeup" data-price="20,000 RWF" aria-label="View larger photo: Natural Glam Makeup, 20,000 RWF">
+              <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1000&auto=format&fit=crop" alt="Natural glam makeup application" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/real/treatment.jpg'">
+              <figcaption><span>Natural Glam Makeup</span><strong>20,000 RWF</strong></figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Booking + Opening Hours ===== -->
+    <section class="section section-dark" id="booking" aria-labelledby="booking-title">
+      <div class="container booking-grid">
+        <div class="booking-side reveal">
+          <p class="eyebrow eyebrow-light">✦ Book Appointment</p>
+          <h2 id="booking-title">Reserve Your <span class="gold-text">Glow</span></h2>
+          <p class="booking-lede">Choose your service, pick a date and time, and confirm instantly on WhatsApp — or call us. Walk-ins are also welcome during opening hours.</p>
+
+          <div class="hours-card">
+            <h3>🕗 Opening Hours <span class="live-badge" id="liveBadge">● Checking…</span></h3>
+            <ul class="hours-list" id="hoursList">
+              <li data-days="1,2,3,4"><span>Monday – Thursday</span><strong>8:00 AM – 7:00 PM</strong></li>
+              <li data-days="5,6"><span>Friday – Saturday</span><strong>8:00 AM – 8:00 PM</strong></li>
+              <li data-days="0"><span>Sunday</span><strong>10:00 AM – 5:00 PM</strong></li>
+            </ul>
+            <p class="hours-note" id="todayNote"></p>
+          </div>
+
+          <a class="btn btn-whatsapp btn-lg" href="https://wa.me/250788123456?text=Hello%20Lilsino%20Beauty%20Salon%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.11.82.83-3.04-.19-.31a8.1 8.1 0 0 1-1.24-4.28c0-4.49 3.65-8.13 8.14-8.13 2.17 0 4.22.85 5.75 2.38a8.08 8.08 0 0 1 2.38 5.76c0 4.48-3.65 8.13-8.13 8.13zm4.47-6.09c-.25-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.25-.63.79-.77.96-.14.16-.29.18-.54.06-.25-.13-1.04-.39-1.98-1.23-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.44-.59 1.64-1.16.2-.57.2-1.05.14-1.16-.06-.1-.23-.16-.48-.28z"/></svg>
+            Book on WhatsApp
+          </a>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+          <h3>Book Your Appointment</h3>
+          <div class="form-row">
+            <label>Your Name *
+              <input type="text" id="bkName" name="name" autocomplete="name" placeholder="e.g. Aline K." required>
+            </label>
+            <label>Phone Number *
+              <input type="tel" id="bkPhone" name="phone" autocomplete="tel" placeholder="+250 7__ ___ ___" required>
+            </label>
+          </div>
+          <label>Select Service *
+            <select id="bkService" name="service" required>
+              <option value="" disabled selected>Choose a service…</option>
+              <option>Bridal Makeup — 30,000 RWF</option>
+              <option>Natural Glam Makeup — 20,000 RWF</option>
+              <option>Graduation Makeup — 25,000 RWF</option>
+              <option>Gel Polish — 10,000 RWF</option>
+              <option>Acrylic Nails &amp; Nail Art — 15,000 RWF</option>
+              <option>Pedicure — 10,000 RWF</option>
+              <option>Wig Installation — 25,000 RWF</option>
+              <option>Wig Customization — 35,000 RWF</option>
+              <option>Hair Styling — 20,000 RWF</option>
+              <option>Braiding — 15,000 RWF</option>
             </select>
           </label>
-          <label>
-            Message
-            <textarea name="message" rows="5" required></textarea>
+          <div class="form-row">
+            <label>Preferred Date *
+              <input type="date" id="bkDate" name="date" required>
+            </label>
+            <label>Preferred Time *
+              <input type="time" id="bkTime" name="time" required>
+            </label>
+          </div>
+          <label>Anything we should know? <span class="optional">(optional)</span>
+            <textarea id="bkNotes" name="notes" rows="3" placeholder="Occasion, look you’d love, questions…"></textarea>
           </label>
-          <button class="button button-primary" type="submit">Send request</button>
-          <p class="form-note">Uses your email app with <code>mailto:</code>. Replace <code>contact@example.com</code> with your own address.</p>
+          <button class="btn btn-rose btn-lg btn-block" type="submit">✨ Confirm Booking via WhatsApp</button>
+          <p class="form-note" id="formNote" role="status">This opens WhatsApp with your booking message ready to send to <strong>+250 788 123 456</strong>. No payment is taken online.</p>
         </form>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="section section-blush" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Testimonials</p>
+          <h2 id="testimonials-title">Loved by <span class="gold-text">Our Clients</span></h2>
+          <p class="section-sub"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 — beauty, confidence and elegance, in their words.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</p>
+            <p class="quote">Lilsino transformed my look perfectly.</p>
+            <footer><span class="avatar" aria-hidden="true">S</span><span><strong>Sarah M.</strong><small>Happy Client</small></span></footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</p>
+            <p class="quote">Best nail and wig installation service in Kigali.</p>
+            <footer><span class="avatar" aria-hidden="true">A</span><span><strong>Aline K.</strong><small>Happy Client</small></span></footer>
+          </blockquote>
+        </div>
+
+        <div class="cta-band reveal">
+          <div>
+            <h3>Ready to feel beautiful, confident &amp; empowered?</h3>
+            <p>Book your glow-up today — your chair is waiting.</p>
+          </div>
+          <a class="btn btn-rose btn-lg" href="#booking">Book Appointment</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Contact Us</p>
+          <h2 id="contact-title">Visit <span class="gold-text">Lilsino</span></h2>
+          <p class="section-sub">Find us in Kicukiro — call, message or simply walk in during opening hours.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div><h3>Location</h3><p>Kicukiro, Kigali, Rwanda</p><a href="https://www.google.com/maps/search/?api=1&query=Kicukiro%2C+Kigali%2C+Rwanda" target="_blank" rel="noopener">Get directions →</a></div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <div><h3>Phone</h3><p><a href="tel:+250788123456">+250 788 123 456</a></p><a href="https://wa.me/250788123456?text=Hello%20Lilsino%20Beauty%20Salon%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Chat on WhatsApp →</a></div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <div><h3>Email</h3><p><a href="mailto:info@lilsinosalon.com">info@lilsinosalon.com</a></p><a href="mailto:info@lilsinosalon.com?subject=Appointment%20enquiry%20—%20Lilsino%20Beauty%20Salon">Send an email →</a></div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon" aria-hidden="true">🕗</span>
+              <div><h3>Opening Hours</h3>
+                <p>Mon – Thu: 8:00 AM – 7:00 PM<br>Fri – Sat: 8:00 AM – 8:00 PM<br>Sun: 10:00 AM – 5:00 PM</p>
+              </div>
+            </div>
+
+            <div class="socials" aria-label="Social media">
+              <a class="social-btn" href="https://www.instagram.com/lilsinobeautysalon" target="_blank" rel="noopener" aria-label="Lilsino Beauty Salon on Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg><span>Instagram</span>
+              </a>
+              <a class="social-btn" href="https://www.facebook.com/lilsinobeautysalon" target="_blank" rel="noopener" aria-label="Lilsino Beauty Salon on Facebook">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M14.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H9.5v3H12v7h2.5z"/></svg><span>Facebook</span>
+              </a>
+              <a class="social-btn" href="https://www.tiktok.com/@lilsinobeautysalon" target="_blank" rel="noopener" aria-label="Lilsino Beauty Salon on TikTok">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.4 3.9 3.6v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.5-2.5 5.6-5.5 5.6-3 0-5.4-2.2-5.4-5.2 0-3.2 2.7-5.5 6-5.1v3.1c-1.5-.3-2.9.7-2.9 2.1 0 1.2 1 2.1 2.2 2.1 1.4 0 2.4-1 2.4-2.7V3h3.2z"/></svg><span>TikTok</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-wrap reveal">
+            <iframe title="Google Maps — Lilsino Beauty Salon, Kicukiro, Kigali, Rwanda" src="https://www.google.com/maps?q=Kicukiro%2C+Kigali%2C+Rwanda&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <p class="map-caption">📍 Kicukiro, Kigali, Rwanda — tap the map to open Google Maps</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
+  <!-- ===== Footer ===== -->
   <footer class="site-footer">
-    <p><strong>lilsino's salon</strong> — static website.</p>
-    <p>Replace placeholder service details, contact details, hours, and any non-CC0 imagery before publishing. No medical or safety claims are made.</p>
-    <p><span id="year"></span> <noscript>2026</noscript></p>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#home">
+          <span class="brand-mark" aria-hidden="true">L</span>
+          <span class="brand-text"><span class="brand-name">Lilsino</span><span class="brand-sub">Beauty Salon</span></span>
+        </a>
+        <p class="footer-tagline">Beauty • Confidence • Elegance</p>
+        <p>Makeup artistry, nail care, wig installation, hair styling &amp; beauty treatments in Kicukiro, Kigali.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <h3>Explore</h3>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#pricing">Pricing</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-contact">
+        <h3>Get in Touch</h3>
+        <p>📍 Kicukiro, Kigali, Rwanda<br><a href="tel:+250788123456">📞 +250 788 123 456</a><br><a href="mailto:info@lilsinosalon.com">✉️ info@lilsinosalon.com</a></p>
+        <p class="footer-hours">Mon–Thu 8 AM–7 PM · Fri–Sat 8 AM–8 PM<br>Sunday 10 AM–5 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Lilsino Beauty Salon. All Rights Reserved.</p>
+    </div>
   </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="whatsapp-float" href="https://wa.me/250788123456?text=Hello%20Lilsino%20Beauty%20Salon%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Book on WhatsApp — chat with Lilsino Beauty Salon">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.11.82.83-3.04-.19-.31a8.1 8.1 0 0 1-1.24-4.28c0-4.49 3.65-8.13 8.14-8.13 2.17 0 4.22.85 5.75 2.38a8.08 8.08 0 0 1 2.38 5.76c0 4.48-3.65 8.13-8.13 8.13zm4.47-6.09c-.25-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.25-.63.79-.77.96-.14.16-.29.18-.54.06-.25-.13-1.04-.39-1.98-1.23-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.44-.59 1.64-1.16.2-.57.2-1.05.14-1.16-.06-.1-.23-.16-.48-.28z"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close photo viewer">✕</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+    <figure class="lb-figure">
+      <img id="lbImg" alt="">
+      <figcaption><span id="lbCaption"></span><strong id="lbPrice"></strong></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button>
+  </div>
 
   <script src="script.js"></script>
 </body>
